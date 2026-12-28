@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pairwise | AI Response Evaluator</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>◩ &nbsp; Pairwise</strong><button id="past">History (0)</button></header>
+<main>
+<div class="line"><small>REVIEW WORKSPACE</small><select aria-label="Question language" id="language"><option>English</option><option>తెలుగు</option></select></div>
+<h1>AI Response Evaluator</h1>
+<p>Compare two sample answers. Rate each from 1 (poor) to 5 (excellent).</p>
+<section><small id="counter"></small><h2 id="question"></h2></section>
+<div class="grid" id="cards"></div>
+<div class="line"><b id="result" role="status"></b><button id="save" disabled>Save & next →</button></div>
+<p id="notice" role="status"></p>
+<details><summary>How to score</summary><p>Accuracy checks the facts. Relevance checks whether the question is answered. Clarity measures how easy the answer is to follow. Language covers grammar and natural wording. Give 3 for a usable answer that needs improvement.</p></details>
+</main>
+<dialog><div class="line"><h2>Review history</h2><button id="close">Close</button></div><div id="records"></div><button id="csv">Download CSV ↓</button></dialog>
+<script src="script.js"></script>
+</html>
